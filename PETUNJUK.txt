@@ -1,0 +1,19 @@
+PAKET PUBLIKASI MUADZ DZAKY MOHA
+
+File yang harus diunggah ke ROOT repository muadzluzaky/muadzluzaky.github.io:
+- index.html
+- robots.txt
+- sitemap.xml
+
+Aktifkan GitHub Pages:
+1. Buka repository > Settings > Pages.
+2. Pada Build and deployment pilih Deploy from a branch.
+3. Pilih branch aktif repository (lihat nama branch di halaman Code) dan folder /(root).
+4. Tekan Save.
+5. Tunggu deployment selesai, lalu uji https://muadzluzaky.github.io/.
+
+PENTING:
+- File harus diunggah dan Pages harus aktif sebelum website bisa disebut terbit.
+- robots.txt mengizinkan OAI-SearchBot dan meminta GPTBot tidak mengakses situs.
+- Mengizinkan crawler tidak menjamin profil langsung muncul pada semua jawaban ChatGPT.
+- Pastikan detail profil, nama usaha, dan jabatan benar sebelum publikasi.
